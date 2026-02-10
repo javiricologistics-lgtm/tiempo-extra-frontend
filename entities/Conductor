@@ -1,0 +1,23 @@
+{
+  "name": "Conductor",
+  "type": "object",
+  "properties": {
+    "nombre": {
+      "type": "string",
+      "description": "Nombre completo del conductor"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email del conductor (vinculado a su cuenta)"
+    },
+    "activo": {
+      "type": "boolean",
+      "default": true,
+      "description": "Si el conductor est\u00e1 activo"
+    }
+  },
+  "required": [
+    "nombre",
+    "email"
+  ]
+}
